@@ -1,24 +1,25 @@
 const projectsData = [
+  
   {
     id: 1,
+    title: "Review Cards",
+    category: "frontend",
+    badge: "Disponivel",
+    description: "Aplicação web de flashcards e agenda de estudos focada em revisão rápida pré-prova sem onboarding burocrático. Conta com Modo Visitante em localStorage, login com Google OAuth e persistência de dados via Supabase.",
+    techs: ["React", "Vite", "Supabase", "Vercel"],
+    image: "./static/img/projects/review-cards.webp",
+    repoUrl: "https://github.com/simelya-dev/review-cards",
+    liveUrl: "https://review-cards-mu.vercel.app",
+    statusText: "Disponivel"
+  },
+  {
+    id: 2,
     title: "Portal ASA Minas",
     category: "frontend",
     badge: "Em Homologação",
     description: "Desenvolvimento de interfaces responsivas (mobile-first), páginas institucionais de notícias, projetos, rodapé e carrossel dinâmico de parceiros.",
     techs: ["HTML5", "Tailwind CSS", "JavaScript", "Django"],
-    image: "./static/img/projects/asa-minas.webp", // Se não tiver print ainda, mude para null
-    repoUrl: null,
-    liveUrl: null,
-    statusText: "Aguardando publicação oficial"
-  },
-  {
-    id: 2,
-    title: "Site Institucional DGM Brasil",
-    category: "frontend",
-    badge: "Em Homologação",
-    description: "Criação de website institucional moderno e responsivo, focado em apresentação profissional de serviços, identidade visual e experiência do usuário.",
-    techs: ["HTML5", "Tailwind CSS", "JavaScript", "UI Design"],
-    image: "./static/img/projects/dgm-brasil.webp", // Se não tiver print ainda, mude para null
+    image: null,
     repoUrl: null,
     liveUrl: null,
     statusText: "Aguardando publicação oficial"
